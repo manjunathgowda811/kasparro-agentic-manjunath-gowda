@@ -1,0 +1,19 @@
+class DataParserAgent:
+    """
+    Responsibility:
+    - Provide clean, structured product data
+    - Single source of truth for the system
+    """
+
+    def parse(self):
+        return {
+            "name": "GlowBoost Vitamin C Serum",
+            "concentration": "10% Vitamin C",
+            "skin_type": ["Oily", "Combination"],
+            "ingredients": ["Vitamin C", "Hyaluronic Acid"],
+            "benefits": ["Brightening", "Fades dark spots"],
+            "usage": "Apply 2–3 drops in the morning before sunscreen",
+            "side_effects": "Mild tingling for sensitive skin",
+            "price": 699
+        }
+
